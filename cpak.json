@@ -4,7 +4,7 @@
   "name": "Flameshot",
   "description": "Capture, annotate and share screenshots.",
   "version": "14.0.0",
-  "image": "ghcr.io/containerpak/flameshot@sha256:891ddadedc3041e73a64974e6fe6218281016b9d1c7c19167402659ca93e30f3",
+  "image": "ghcr.io/containerpak/flameshot@sha256:1827ed34c54ee246215913c0114551d9c6d414283e2393c8a7e834b52e2352d2",
   "binaries": [
     "/usr/bin/flameshot"
   ],
